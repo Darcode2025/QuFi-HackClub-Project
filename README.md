@@ -56,6 +56,6 @@ and it is still efficient but it can be easier and quicker.
 ![PCB](Images_QuFI/PCB_Day8.png)
 
 ## Schematic
-![Schematic](Images_QuFI/Schematics_Day4.png)
+![Schematic](Images_QuFI/Final_Schematics.png)
 
 
