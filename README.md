@@ -53,7 +53,7 @@ and it is still efficient but it can be easier and quicker.
 ![3D Model](Images_QuFI/CAD_Day14-15.png)
 
 ## PCB
-![PCB](Images_QuFI/PCB_Day8.png)
+![PCB](Images_QuFI/Final_PCB.png)
 
 ## Schematic
 ![Schematic](Images_QuFI/Final_Schematics.png)
