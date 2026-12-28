@@ -52,7 +52,7 @@ and it is still efficient but it can be easier and quicker.
 ## Full 3D Model without keycaps and knob (Assembled)
 ![3D Model](Images_QuFI/CAD_Day14-15.png)
 
-## PCB
+## Fully Routed PCB
 ![PCB](Images_QuFI/Final_PCB.png)
 
 ## Schematic
