@@ -50,10 +50,10 @@ and it is still efficient but it can be easier and quicker.
 # Images
 
 ## Full Render (Assembled)
-![3D Model](QuFi_Render.png)
+![3D Model](Images_QuFi/QuFi_Render.png)
 
 ## Full Render (Exploded)
-![3D Model](Exploded_1.png)
+![3D Model](Images_QuFI/Exploded_1.png)
 
 ## Fully Routed PCB
 ![PCB](Images_QuFI/Final_PCB.png)
