@@ -105,3 +105,12 @@ difficult. So I edited the bottom and top part to be uniform with the board and 
 ![pcb layout version 1](Images_QuFI/CAD_Day14-15.png)
 
 **Total time spent: 4.5 hours**
+
+# December 28 .: Updating cad, repo, design and etc.
+
+Once I got the feedback I had my Winter break so enjoyed that, then once back I looked through the feedback mainly highlighting cad files formating, lack of gerber files, updated BOM and some more updated images. So 
+I got to work and hopefuly everything is good and setup! Learned how to make an expanded view in Fusion which was pretty fun, hopefully n my next project I learn how to make it an animation that'd be pretty sweet.
+
+![pcb layout version 1](Images_QuFI/CAD_Day14-15.png)
+
+**Total time spent: 2 hours**
