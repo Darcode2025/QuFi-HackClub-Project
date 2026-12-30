@@ -114,3 +114,10 @@ I got to work and hopefuly everything is good and setup! Learned how to make an 
 ![pcb layout version 1](Images_QuFI/Qufi_Render.png)
 ![pcb layout version 1](Images_QuFI/Exploded_1.png)
 **Total time spent: 2 hours**
+
+# December 29 .: Working on Firmware
+
+Started working on qmk firmware. Lets just say that my coding skills could use some(a lot of) touchups. I installed msys and did the setup, then I looked a bit on how to code it, now im working on the actual excel functions
+integrations, and etc.
+
+**Total time spent: 1 hours**
