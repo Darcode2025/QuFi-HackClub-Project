@@ -119,5 +119,6 @@ I got to work and hopefuly everything is good and setup! Learned how to make an 
 
 Started working on qmk firmware. Lets just say that my coding skills could use some(a lot of) touchups. I installed msys and did the setup, then I looked a bit on how to code it, now im working on the actual excel functions
 integrations, and etc.
+![pcb layout version 1](Images_QuFI/msys.png)
 
 **Total time spent: 1 hours**
